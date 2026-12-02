@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=1440"><title>Collagène marin, maquette datashake pour Nutrimuscle</title>
+<link rel="stylesheet" href="nm-base.css">
+<style>
+.ariane{font-size:13px;color:var(--muted);padding:18px 0 0}
+.ariane b{color:#000;font-weight:400}
+.tete{display:grid;grid-template-columns:1fr 420px;gap:48px;padding:22px 0 30px;align-items:start}
+.tete h1{font-size:46px;margin-bottom:14px}
+.tete .chapo{font-size:16px;color:#2B2B2B;max-width:700px}
+.tete .chapo b{font-weight:700}
+.reassu{display:flex;gap:10px;margin-top:20px;flex-wrap:wrap}
+.reassu span{font-size:13px;border:1px solid var(--line);background:#fff;border-radius:3px;padding:6px 10px}
+.serp{background:#fff;border:1px solid var(--line);border-radius:6px;padding:16px 18px;font-family:Arial,sans-serif}
+.serp .lab{font-family:"DM Sans";font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+.serp .u{font-size:12px;color:#202124}
+.serp .t{font-size:19px;color:#1a0dab;margin:4px 0 4px;line-height:1.25}
+.serp .d{font-size:13px;color:#4d5156;line-height:1.45}
+.soeurs{display:flex;gap:10px;padding:0 0 22px;border-bottom:1px solid var(--line)}
+.soeurs a{font-family:Gustavo;font-weight:700;font-size:14px;padding:8px 14px;border:1px solid #000;border-radius:2px}
+.soeurs a.on{background:#000;color:#fff}
+.soeurs a.new{border-style:dashed}
+.outils{display:flex;justify-content:space-between;align-items:center;padding:16px 0}
+.filtres{display:flex;gap:8px}
+.filtres span{font-size:13px;border:1px solid var(--line);border-radius:3px;padding:7px 12px;background:#fff}
+.outils .tri{font-size:13px;color:var(--muted)}
+.grille{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.prod{background:var(--grey);border-radius:4px;padding:14px;display:flex;flex-direction:column}
+.prod .img{height:220px;background-size:contain;background-repeat:no-repeat;background-position:center;position:relative}
+.prod .img .badge{position:absolute;left:0;top:0}
+.prod .acc{font-size:12px;color:var(--muted);margin:10px 0 4px}
+.prod h3{font-size:17px;margin-bottom:6px}
+.prod .pt{font-size:13px;color:#2B2B2B;margin-bottom:10px;flex:1}
+.prod .prix{font-family:Gustavo;font-weight:700;font-size:18px;margin-bottom:10px}
+.prod .prix small{font-family:"DM Sans";font-weight:400;font-size:12px;color:var(--muted)}
+.prod .btn{justify-content:center}
+section.bloc{padding-top:56px}
+.titre-sec h2{font-size:30px;margin-bottom:6px}
+.titre-sec p{font-size:15px;color:var(--muted);margin-bottom:22px}
+table.comp{width:100%;border-collapse:collapse;font-size:15px}
+table.comp th{font-family:Gustavo;font-weight:700;text-align:left;font-size:14px;padding:12px 14px;background:#000;color:#fff}
+table.comp td{padding:13px 14px;border-bottom:1px solid var(--line)}
+table.comp tr.on td{background:#EAF5FC}
+table.comp td.p{font-family:Gustavo;font-weight:700}
+.choisir{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.choisir .c{border:1px solid var(--line);border-radius:4px;padding:22px}
+.choisir .c .n{font-family:Gustavo;font-weight:700;font-size:32px;color:var(--blue);margin-bottom:6px}
+.choisir .c h3{font-size:19px;margin-bottom:8px}
+.choisir .c p{font-size:14px;color:#2B2B2B}
+.texte{display:grid;grid-template-columns:1fr 360px;gap:48px}
+.texte h2{font-size:28px;margin-bottom:12px}
+.texte h3{font-size:20px;margin:22px 0 8px}
+.texte p{font-size:15px;color:#2B2B2B;margin-bottom:10px}
+.encart{background:var(--grey);border-radius:4px;padding:22px;align-self:start}
+.encart h4{font-size:18px;margin-bottom:12px}
+.encart a{display:block;font-size:14px;padding:9px 0;border-top:1px solid var(--line)}
+.encart a:first-of-type{border-top:0}
+.encart a b{font-family:Gustavo}
+.faq details{border-bottom:1px solid var(--line);padding:16px 0}
+.faq summary{font-family:Gustavo;font-weight:700;font-size:18px;cursor:pointer;list-style:none;display:flex;justify-content:space-between}
+.faq summary:after{content:"+";font-size:22px}
+.faq details[open] summary:after{content:"–"}
+.faq p{font-size:15px;color:#2B2B2B;margin-top:10px;max-width:900px}
+.carnet{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.carnet .carte .img{height:160px;background-size:cover;background-position:center;border-radius:4px}
+.carnet .carte h4{font-size:17px;margin:12px 0 4px}
+.carnet .carte .meta{font-size:13px;color:var(--muted)}
+.notes{background:#000;color:#fff;margin-top:72px;padding:40px 0}
+.notes h2{font-size:26px;margin-bottom:6px}
+.notes .s{font-size:14px;color:#BDBDBD;margin-bottom:24px}
+.notes ol{display:grid;grid-template-columns:repeat(2,1fr);gap:14px 40px;list-style:none;counter-reset:n}
+.notes li{counter-increment:n;font-size:14px;color:#E8E8E8;display:flex;gap:12px}
+.notes li:before{content:counter(n);flex:0 0 26px;height:26px;border-radius:50%;background:#FFFF7D;color:#000;font-family:Gustavo;font-weight:700;display:flex;align-items:center;justify-content:center}
+.notes li b{color:#fff;font-family:Gustavo}
+footer.site{margin-top:0;border-top:1px solid #333}
+</style></head>
+<body>
+<div class="annonce">Livraison gratuite à domicile à partir de 100€ d'achats</div>
+<header class="site"><div class="wrap">
+  <img class="logo" src="https://www.nutrimuscle.com/cdn/shop/files/LogoNM_Horizontal_2026_152x25_b5d033a6-c21e-4caf-a0de-1522a7dd48b4.svg" alt="Nutrimuscle">
+  <nav><span>Produits</span><span>Objectifs</span><span>Tous les produits</span><span>Nos packs</span></nav>
+  <div class="droite"><div class="search">Rechercher <span>&#9906;</span></div><span>Le carnet</span><span>Nm Community</span><i class="ic"></i><i class="ic" style="border-radius:3px"></i></div>
+</div></header>
+
+<div class="wrap">
+  <div class="ariane">Accueil &rsaquo; Compléments alimentaires &rsaquo; Collagènes &rsaquo; <b>Collagène marin</b></div>
+
+  <div class="tete rel">
+    <span class="mk" style="left:-40px;top:28px">1</span>
+    <div>
+      <h1>Collagène marin</h1>
+      <p class="chapo">Nos collagènes marins sont des <b>peptides de collagène de type I Peptan®</b>, issus de poissons blancs sauvages pêchés dans des pêcheries certifiées MSC et fabriqués en France. Une alternative au collagène bovin, en poudre aromatisée ou en gélules, pour une cure au quotidien.</p>
+      <div class="reassu"><span>Peptan® de Rousselot</span><span>Fabriqué en France</span><span>Pêche certifiée MSC</span><span>Poudre ou gélules</span></div>
+    </div>
+    <div class="serp rel">
+      <span class="mk" style="right:-14px;top:-14px">2</span>
+      <div class="lab">Aperçu dans Google</div>
+      <div class="u">nutrimuscle.com › collagene-marin</div>
+      <div class="t">Quel collagène marin choisir, poudre ou gélules ? | Nutrimuscle</div>
+      <div class="d">Collagène marin Peptan® de type I, issu de poissons sauvages MSC et fabriqué en France. En poudre aromatisée dès 34,95 € ou en gélules dès 19,95 €.</div>
+    </div>
+  </div>
+
+  <div class="soeurs rel">
+    <span class="mk" style="left:-40px;top:4px">3</span>
+    <a href="#">Tous les collagènes</a><a class="on" href="#">Collagène marin</a><a href="#">Peptides de collagène</a><a href="#">Collagène type 2</a><a class="new" href="#">Glucosamine</a><a href="#">Articulations</a>
+  </div>
+
+  <div class="outils">
+    <div class="filtres"><span>Format</span><span>Saveur</span><span>Moment de prise</span><span>Prix</span></div>
+    <div class="tri">4 produits · Trier par meilleures ventes</div>
+  </div>
+
+  <div class="grille rel">
+    <span class="mk" style="left:-40px;top:10px">4</span>
+    <div class="prod"><div class="img" style="background-image:url(https://cdn.shopify.com/s/files/1/0318/5718/0809/files/MCOL0200G0E3-MARIN-COLLAGENE-200G-PECI-750ML-V2_41b8bcfd-b644-4283-8def-95576f3487df.png?v=1795026572)"><span class="badge">Meilleure vente</span></div><div class="acc">Poudre · 4 saveurs et nature</div><h3>Collagène Marin Peptan® en poudre</h3><p class="pt">Type I, 10 g par jour dans un verre d'eau.</p><div class="prix">Dès 34,95 € <small>200 g</small></div><a class="btn" href="#">Choisir</a></div>
+    <div class="prod"><div class="img" style="background-image:url(https://cdn.shopify.com/s/files/1/0318/5718/0809/files/MCOLG01200E3-MARIN-COLLAGENE-120GL-250ML-V2_e89ac0f4-1cd7-4b61-bc80-4a301532350f.png?v=1795026578)"></div><div class="acc">Gélules · sans goût</div><h3>Collagène Marin Peptan® en gélules</h3><p class="pt">Type I, 8 gélules par jour, pratique en déplacement.</p><div class="prix">Dès 19,95 € <small>120 gélules</small></div><a class="btn" href="#">Choisir</a></div>
+    <div class="prod"><div class="img" style="background-image:url(https://cdn.shopify.com/s/files/1/0318/5718/0809/files/SPEP020001E3-SUPERCOLLAGENMIX-200G-750ML-V3_5bd4043c-0e80-404e-91b3-e41986cc3919.png?v=1795026595)"><span class="badge">Mix</span></div><div class="acc">Poudre · plusieurs collagènes</div><h3>Super Collagène Mix en poudre</h3><p class="pt">Pour combiner plusieurs sources de collagène en une prise.</p><div class="prix">Dès 25,95 €</div><a class="btn noir" href="#">Voir le produit</a></div>
+    <div class="prod"><div class="img" style="background-image:url(https://cdn.shopify.com/s/files/1/0318/5718/0809/files/KOMB0200S0E3-KOMBUCHA-COLLAGEN-200G-PACI-750ML-V1_f0c19cfa-9a27-475a-ba96-ba258a7388d4.png?v=1795026595)"><span class="badge">Nouveau</span></div><div class="acc">Poudre · 2 saveurs</div><h3>Clear Collagen Kombucha</h3><p class="pt">Le collagène en boisson fraîche, façon kombucha.</p><div class="prix">Dès 24,95 €</div><a class="btn noir" href="#">Voir le produit</a></div>
+  </div>
+
+  <section class="bloc rel">
+    <span class="mk" style="left:-40px;top:58px">5</span>
+    <div class="titre-sec"><h2>Comparer nos collagènes</h2><p>Marin, bovin ou type II : le bon collagène dépend de vos préférences et de votre façon de le prendre.</p></div>
+    <table class="comp">
+      <tr><th>Produit</th><th>Origine</th><th>Type</th><th>Format</th><th>Dose par jour</th><th>Prix</th></tr>
+      <tr class="on"><td>Collagène Marin Peptan® en poudre</td><td>Poissons blancs sauvages, MSC</td><td>I</td><td>Poudre aromatisée ou nature</td><td>10 g</td><td class="p">Dès 34,95 €</td></tr>
+      <tr class="on"><td>Collagène Marin Peptan® en gélules</td><td>Poissons blancs sauvages, MSC</td><td>I</td><td>Gélules</td><td>8 gélules</td><td class="p">Dès 19,95 €</td></tr>
+      <tr><td>Collagène Peptides Peptan® en poudre</td><td>Bovine</td><td>I</td><td>Poudre</td><td>Voir la fiche</td><td class="p">Dès 14,95 €</td></tr>
+      <tr><td>Collagène 2 (Colartix®) en gélules</td><td>Voir la fiche</td><td>II</td><td>Gélules</td><td>Voir la fiche</td><td class="p">Dès 24,95 €</td></tr>
+    </table>
+  </section>
+
+  <section class="bloc rel">
+    <span class="mk" style="left:-40px;top:58px">6</span>
+    <div class="titre-sec"><h2>Comment choisir son collagène marin&nbsp;?</h2><p>Trois questions à se poser avant de commencer une cure.</p></div>
+    <div class="choisir">
+      <div class="c"><div class="n">01</div><h3>Poudre ou gélules</h3><p>La poudre se dose en une prise de 10 g et existe en plusieurs saveurs. Les gélules n'ont pas de goût et se glissent dans un sac de sport, à raison de 8 par jour.</p></div>
+      <div class="c"><div class="n">02</div><h3>Marin ou bovin</h3><p>Les deux sont des peptides Peptan® de type I. Le marin vient de poissons sauvages et convient aux pesco-végétariens, le bovin coûte moins cher au gramme.</p></div>
+      <div class="c"><div class="n">03</div><h3>La durée de la cure</h3><p>Le collagène se prend chaque jour, sur plusieurs semaines. Le format 500 g en poudre ou 400 gélules revient moins cher sur une cure longue.</p></div>
+    </div>
+  </section>
+
+  <section class="bloc rel">
+    <span class="mk" style="left:-40px;top:0">7</span>
+    <div class="texte">
+      <div>
+        <h2>Le collagène marin, ce qu'il faut savoir</h2>
+        <p>Le collagène est la protéine la plus abondante du corps humain. Sa production naturelle diminue avec l'âge, à partir de 25 ans environ, et l'entraînement intensif sollicite fortement les tendons et les articulations.</p>
+        <h3>D'où vient notre collagène marin&nbsp;?</h3>
+        <p>Il est extrait de poissons blancs sauvages, issus de pêcheries certifiées MSC. Les peptides Peptan® sont produits par Rousselot et fabriqués en France, avec un faible poids moléculaire, autour de 5 000 daltons.</p>
+        <h3>Quelle différence avec le collagène bovin&nbsp;?</h3>
+        <p>Le collagène marin et le collagène bovin Peptan® sont tous les deux de type I. La différence tient surtout à l'origine, au prix et aux préférences alimentaires.</p>
+      </div>
+      <aside class="encart">
+        <h4>Aller plus loin</h4>
+        <a href="#"><b>Tous les collagènes</b><br>Marin, bovin, type II et mix</a>
+        <a href="#"><b>Santé des articulations</b><br>Glucosamine, Flex Recovery, Collagen Repair</a>
+        <a href="#"><b>Guide du Carnet</b><br>Comment choisir son collagène de qualité</a>
+      </aside>
+    </div>
+  </section>
+
+  <section class="bloc faq rel">
+    <span class="mk" style="left:-40px;top:58px">8</span>
+    <div class="titre-sec"><h2>Questions fréquentes sur le collagène marin</h2><p>Les questions que nos clients nous posent le plus souvent.</p></div>
+    <details open><summary>Quand prendre du collagène marin&nbsp;?</summary><p>Le moment compte moins que la régularité : prenez votre dose chaque jour, le matin, en collation ou après l'entraînement, selon ce qui vous est le plus simple à tenir sur toute la cure.</p></details>
+    <details><summary>Quelle quantité de collagène marin par jour&nbsp;?</summary><p>Nous recommandons 10 g par jour pour la poudre et 8 gélules par jour pour le format gélules.</p></details>
+    <details><summary>Collagène marin ou bovin, lequel choisir&nbsp;?</summary><p>Les deux sont des peptides Peptan® de type I. Le marin convient aux personnes qui évitent la viande bovine ou suivent un régime pesco-végétarien, le bovin est plus économique.</p></details>
+    <details><summary>Le collagène marin a-t-il un goût de poisson&nbsp;?</summary><p>La version nature est très neutre. Pour masquer tout arrière-goût, choisissez une poudre aromatisée ou les gélules, qui n'ont aucun goût.</p></details>
+    <details><summary>Le collagène marin convient-il aux personnes allergiques au poisson&nbsp;?</summary><p>Il est issu de poisson : en cas d'allergie, demandez l'avis de votre médecin avant de le prendre.</p></details>
+  </section>
+
+  <section class="bloc rel">
+    <span class="mk" style="left:-40px;top:0">9</span>
+    <div class="titre-sec"><h2>Nos articles sur le collagène</h2><p>Les décryptages du Carnet pour bien utiliser votre collagène.</p></div>
+    <div class="carnet">
+      <div class="carte"><div class="img" style="background-image:url(https://www.nutrimuscle.com/cdn/shop/articles/0.jpg)"></div><h4>Les bienfaits du collagène marin</h4><div class="meta">Le Carnet · Collagène</div></div>
+      <div class="carte"><div class="img" style="background-image:url(https://www.nutrimuscle.com/cdn/shop/articles/Blog_Quand_prendre_le_collagene__-1000x635_-_1_d6b7bd59-e30b-450a-a3b1-60f3772adc01.jpg)"></div><h4>Quand prendre le collagène&nbsp;?</h4><div class="meta">Le Carnet · Collagène</div></div>
+      <div class="carte"><div class="img" style="background-image:url(https://www.nutrimuscle.com/cdn/shop/articles/Blog_article-collagene-1000x635_-_1_1_05cc0419-7e54-4a4e-8242-525d11434693.jpg)"></div><h4>Comment choisir son collagène de qualité&nbsp;?</h4><div class="meta">Le Carnet · Collagène</div></div>
+    </div>
+  </section>
+</div>
+
+<div class="notes"><div class="wrap">
+  <h2>Les choix SEO et GEO de cette page</h2>
+  <p class="s">Maquette datashake pour Nutrimuscle. Produits, prix et informations repris du site au 2 décembre 2026.</p>
+  <ol>
+    <li><span><b>Une page par recherche.</b> « Collagène marin » (74 000 recherches par mois) n'a pas de page aujourd'hui : un H1 et une introduction écrits sur ce mot-clé, avec les preuves produit dès les premières lignes.</span></li>
+    <li><span><b>Un title en question.</b> Il reprend la recherche et l'hésitation du client (poudre ou gélules), avec le prix d'entrée dans la meta description.</span></li>
+    <li><span><b>Le maillage entre collections sœurs.</b> Tous les collagènes, peptides, type 2 et glucosamine (à créer) sont reliés, Google comprend l'arborescence de la verticale.</span></li>
+    <li><span><b>Une grille courte et ciblée.</b> Les produits marins d'abord, puis les mix qui répondent à la même recherche, sans diluer la page.</span></li>
+    <li><span><b>Un tableau comparatif.</b> Le format que les IA reprennent le plus volontiers dans leurs réponses, et qui aide à choisir sans quitter la page.</span></li>
+    <li><span><b>Un guide « comment choisir ».</b> Il capte les recherches de comparaison et rassure avant l'achat.</span></li>
+    <li><span><b>Un texte sous la grille.</b> Origine, fabrication et différence avec le bovin, sur des faits vérifiables repris des fiches produits.</span></li>
+    <li><span><b>Une FAQ balisée.</b> Les questions posées dans Google et dans les IA, avec des réponses courtes et des données structurées FAQ.</span></li>
+    <li><span><b>Le Carnet relié à la collection.</b> Les articles renvoient vers la page qui vend, et la page renvoie vers les articles qui expliquent.</span></li>
+  </ol>
+</div></div>
+
+<footer class="site"><div class="wrap"><img src="https://www.nutrimuscle.com/cdn/shop/files/LogoNM_Horizontal_2026_152x25_b5d033a6-c21e-4caf-a0de-1522a7dd48b4.svg" style="height:20px;filter:brightness(0) invert(1)" alt=""><span>Produits · Objectifs · Le Carnet · Nm Community</span></div></footer>
+</body></html>
